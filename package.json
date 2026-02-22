@@ -1,0 +1,24 @@
+{
+  "name": "validfi-moltlaunch-agent",
+  "version": "1.0.0",
+  "description": "ValidFi AI Advisor agent on Moltlaunch - accepts tasks for project validation, wallet analysis, and strategic advice",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "register": "ts-node src/register.ts"
+  },
+  "dependencies": {
+    "moltlaunch": "^2.7.0",
+    "axios": "^1.7.0",
+    "viem": "^2.46.0",
+    "x402-axios": "^0.2.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^22.0.0"
+  }
+}
